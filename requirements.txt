@@ -1,0 +1,14 @@
+# Notebook 01 (Colab, A100 recommended). The notebook installs these itself in Block 2.
+transformers>=4.50,<5
+peft>=0.14
+accelerate>=1.0
+bitsandbytes>=0.45
+scikit-learn
+scipy
+seaborn
+joblib
+pandas
+numpy
+matplotlib
+# Notebook 02 (Kaggle, 2x T4) installs vLLM in its own virtual environment (/tmp/vllm_env)
+# and also uses fastapi, httpx, huggingface_hub and joblib inside the notebook environment.
